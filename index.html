@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anime Zone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎌 Anime Zone</h1>
+
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Animes</a>
+            <a href="#">Recomendaciones</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <h2>Descubre tu próximo anime</h2>
+
+        <p>
+            Explora animes, descubre nuevos personajes
+            y encuentra tu próxima serie favorita.
+        </p>
+
+        <input
+            type="text"
+            id="buscador"
+            placeholder="🔎 Buscar anime..."
+        >
+
+    </section>
+
+    <main>
+
+        <h2>⭐ Animes destacados</h2>
+
+        <div class="animes">
+
+            <div class="anime">
+                <div class="imagen">🎭</div>
+
+                <h3>Classroom of the Elite</h3>
+
+                <p>Psicológico · Misterio · Escolar</p>
+
+                <button onclick="verAnime('Classroom of the Elite')">
+                    Ver información
+                </button>
+            </div>
+
+            <div class="anime">
+                <div class="imagen">⚔️</div>
+
+                <h3>Attack on Titan</h3>
+
+                <p>Acción · Drama · Misterio</p>
+
+                <button onclick="verAnime('Attack on Titan')">
+                    Ver información
+                </button>
+            </div>
+
+            <div class="anime">
+                <div class="imagen">👻</div>
+
+                <h3>Death Note</h3>
+
+                <p>Psicológico · Misterio · Thriller</p>
+
+                <button onclick="verAnime('Death Note')">
+                    Ver información
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
